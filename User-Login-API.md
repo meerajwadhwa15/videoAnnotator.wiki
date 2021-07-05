@@ -38,7 +38,9 @@
       `email : johnwirk@gmail.com`
       
         `role : Normal`
-      
+
+      `token: adberadgweqh`
+
       }
 
 * **Error Response:**
